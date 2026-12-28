@@ -18,6 +18,8 @@ FaceBlur is an Android application developed to help users protect privacy by de
 
 ## Application Screenshots
 
+## Application Screenshots
+
 ### Home Screen
 ![Home Screen](screenshots/home.png)
 
@@ -38,7 +40,6 @@ FaceBlur is an Android application developed to help users protect privacy by de
 
 ### Export Result
 ![Export Result](screenshots/export-result.png)
-
 
 ## Technology Stack
 
