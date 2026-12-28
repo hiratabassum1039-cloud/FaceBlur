@@ -16,31 +16,44 @@ FaceBlur is an Android application developed to help users protect privacy by de
 - **Settings:** Manage application preferences.
 - **Premium Interface:** Includes a premium screen and billing integration interfaces.
 
-## Application Screenshots
+
 
 ## Application Screenshots
 
-### Home Screen
-![Home Screen](screenshots/home.png)
+### 1. Home Screen
+The main screen of the Face Blur application.
 
-### Image Import
-![Image Import](screenshots/import-image.png)
+![Home Screen](FaceBlur-Screenshots/home.png)
 
-### Face Detection
-![Face Detection](screenshots/face-detection.png)
+### 2. Image Import
+Import an image from the device gallery.
 
-### Blur Editor
-![Blur Editor](screenshots/blur-editor.png)
+![Image Import](FaceBlur-Screenshots/image-import.png)
 
-### Video Analysis
-![Analyzing Video](screenshots/analyzing-video.png)
+### 3. Face Detection
+Automatic face detection using ML Kit.
 
-### Video Editing
-![Video Editing](screenshots/video-editing.png)
+![Face Detection](FaceBlur-Screenshots/face-detection.png)
 
-### Export Result
-![Export Result](screenshots/export-result.png)
+### 4. Blur Editor
+Apply different blur effects to detected faces.
 
+![Blur Editor](FaceBlur-Screenshots/blur-editor.png)
+
+### 5. Video Analysis
+Analyze videos to detect faces.
+
+![Analyzing Video](FaceBlur-Screenshots/analyzing-video.png)
+
+### 6. Video Editing
+Apply face blur effects to videos.
+
+![Video Editing](FaceBlur-Screenshots/video-editing.png)
+
+### 7. Export Result
+Preview and save the edited media.
+
+![Export Result](FaceBlur-Screenshots/export-result.png)
 ## Technology Stack
 
 | Technology | Purpose |
