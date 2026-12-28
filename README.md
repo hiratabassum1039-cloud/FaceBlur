@@ -19,39 +19,26 @@ FaceBlur is an Android application developed to help users protect privacy by de
 ## Application Screenshots
 
 ### Home Screen
-The main screen provides access to image and video editing features.
-
 ![Home Screen](screenshots/home.png)
 
 ### Image Import
-Select an image from the device gallery to start editing.
-
 ![Image Import](screenshots/import-image.png)
 
 ### Face Detection
-Automatically identify faces in the selected image using ML Kit.
-
 ![Face Detection](screenshots/face-detection.png)
 
 ### Blur Editor
-Choose and apply different blur effects to selected faces.
-
 ![Blur Editor](screenshots/blur-editor.png)
 
 ### Video Analysis
-Analyze video content for face detection and processing.
-
 ![Analyzing Video](screenshots/analyzing-video.png)
 
 ### Video Editing
-Apply face-blurring effects to video content.
-
 ![Video Editing](screenshots/video-editing.png)
 
 ### Export Result
-Preview and save the final edited media.
-
 ![Export Result](screenshots/export-result.png)
+
 
 ## Technology Stack
 
