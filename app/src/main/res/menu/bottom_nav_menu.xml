@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/FirstFragment"
+        android:icon="@drawable/home_nav_home_state"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/RecentsFragment"
+        android:icon="@drawable/home_nav_history_state"
+        android:title="Recents" />
+    <item
+        android:id="@+id/SettingsFragment"
+        android:icon="@drawable/home_nav_settings_state"
+        android:title="@string/nav_settings" />
+</menu>

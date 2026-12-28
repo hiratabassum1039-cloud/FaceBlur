@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FirstFragment">
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/FirstFragment"
+        android:name="com.example.faceblur.FirstFragment"
+        android:label="@string/first_fragment_label"
+        tools:layout="@layout/fragment_first">
+
+        <action
+            android:id="@+id/action_FirstFragment_to_RecentsFragment"
+            app:destination="@id/RecentsFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_SettingsFragment"
+            app:destination="@id/SettingsFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_PremiumFragment"
+            app:destination="@id/PremiumFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_DetectionFragment"
+            app:destination="@id/DetectionFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_BlurOptionFragment"
+            app:destination="@id/BlurOptionFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_ManualSelectFragment"
+            app:destination="@id/ManualSelectFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_ExportResultFragment"
+            app:destination="@id/ExportResultFragment" />
+    </fragment>
+
+    <!-- Recents Fragment -->
+    <fragment
+        android:id="@+id/RecentsFragment"
+        android:name="com.example.faceblur.ui.RecentsFragment"
+        android:label="Recent Edits"
+        tools:layout="@layout/fragment_recents">
+
+        <action
+            android:id="@+id/action_RecentsFragment_to_ExportResultFragment"
+            app:destination="@id/ExportResultFragment" />
+        <action
+            android:id="@+id/action_RecentsFragment_to_BlurOptionFragment"
+            app:destination="@id/BlurOptionFragment" />
+        <action
+            android:id="@+id/action_RecentsFragment_to_PremiumFragment"
+            app:destination="@id/PremiumFragment" />
+    </fragment>
+
+    <!-- Settings Fragment -->
+    <fragment
+        android:id="@+id/SettingsFragment"
+        android:name="com.example.faceblur.ui.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings">
+
+        <action
+            android:id="@+id/action_SettingsFragment_to_PremiumFragment"
+            app:destination="@id/PremiumFragment" />
+    </fragment>
+
+    <!-- Premium Fragment -->
+    <fragment
+        android:id="@+id/PremiumFragment"
+        android:name="com.example.faceblur.ui.PremiumFragment"
+        android:label="Premium"
+        tools:layout="@layout/fragment_premium" />
+
+    <!-- Detection Fragment -->
+    <fragment
+        android:id="@+id/DetectionFragment"
+        android:name="com.example.faceblur.ui.DetectionFragment"
+        android:label="Face Detection"
+        tools:layout="@layout/fragment_detection">
+
+        <action
+            android:id="@+id/action_DetectionFragment_to_FaceSelectionFragment"
+            app:destination="@id/FaceSelectionFragment" />
+        <action
+            android:id="@+id/action_DetectionFragment_to_ManualSelectFragment"
+            app:destination="@id/ManualSelectFragment" />
+        <action
+            android:id="@+id/action_DetectionFragment_to_BlurOptionFragment"
+            app:destination="@id/BlurOptionFragment" />
+    </fragment>
+
+    <!-- Face Selection Fragment -->
+    <fragment
+        android:id="@+id/FaceSelectionFragment"
+        android:name="com.example.faceblur.ui.FaceSelectionFragment"
+        android:label="Face Selection"
+        tools:layout="@layout/fragment_face_selection">
+
+        <action
+            android:id="@+id/action_FaceSelectionFragment_to_ManualSelectFragment"
+            app:destination="@id/ManualSelectFragment" />
+        <action
+            android:id="@+id/action_FaceSelectionFragment_to_DetectionFragment"
+            app:destination="@id/DetectionFragment" />
+        <action
+            android:id="@+id/action_FaceSelectionFragment_to_BlurOptionFragment"
+            app:destination="@id/BlurOptionFragment" />
+        <action
+            android:id="@+id/action_FaceSelectionFragment_to_VideoBlurEditorFragment"
+            app:destination="@id/VideoBlurEditorFragment" />
+    </fragment>
+
+    <!-- Video-only editing and export flow -->
+    <fragment
+        android:id="@+id/VideoBlurEditorFragment"
+        android:name="com.example.faceblur.ui.VideoBlurEditorFragment"
+        android:label="Video Blur Editor"
+        tools:layout="@layout/fragment_video_blur_editor">
+        <action
+            android:id="@+id/action_VideoBlurEditorFragment_to_VideoExportFragment"
+            app:destination="@id/VideoExportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/VideoExportFragment"
+        android:name="com.example.faceblur.ui.VideoExportFragment"
+        android:label="Export &amp; Process"
+        tools:layout="@layout/fragment_video_export">
+        <action
+            android:id="@+id/action_VideoExportFragment_to_ExportResultFragment"
+            app:destination="@id/ExportResultFragment" />
+    </fragment>
+
+    <!-- Manual Select Fragment -->
+    <fragment
+        android:id="@+id/ManualSelectFragment"
+        android:name="com.example.faceblur.ui.ManualSelectFragment"
+        android:label="Manual Selection"
+        tools:layout="@layout/fragment_manual_select">
+
+        <action
+            android:id="@+id/action_ManualSelectFragment_to_BlurOptionFragment"
+            app:destination="@id/BlurOptionFragment" />
+    </fragment>
+
+    <!-- Blur Option Fragment -->
+    <fragment
+        android:id="@+id/BlurOptionFragment"
+        android:name="com.example.faceblur.ui.BlurOptionFragment"
+        android:label="Blur Options"
+        tools:layout="@layout/fragment_blur_option">
+
+        <action
+            android:id="@+id/action_BlurOptionFragment_to_ExportResultFragment"
+            app:destination="@id/ExportResultFragment" />
+    </fragment>
+
+    <!-- Export Result Fragment -->
+    <fragment
+        android:id="@+id/ExportResultFragment"
+        android:name="com.example.faceblur.ui.ExportResultFragment"
+        android:label="Export Result"
+        tools:layout="@layout/fragment_export_result">
+
+        <action
+            android:id="@+id/action_ExportResultFragment_to_FirstFragment"
+            app:destination="@id/FirstFragment"
+            app:popUpTo="@id/FirstFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

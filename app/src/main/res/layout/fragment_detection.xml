@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F7F7F7" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="53dp" android:paddingBottom="52dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/btn_back" android:layout_width="33dp" android:layout_height="33dp"
+                android:src="@drawable/detection_back" android:contentDescription="Back"
+                android:focusable="true" android:clickable="true" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="14dp" android:orientation="vertical">
+                <TextView android:id="@+id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:fontFamily="@font/visby_round_demibold" android:textSize="22sp" android:textColor="#696969"
+                    android:text="Detecting Faces" />
+                <TextView android:id="@+id/tv_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:fontFamily="@font/visby_round_regular" android:textSize="12sp" android:textColor="#646464"
+                    android:text="AI is scanning your photo to find and detect faces." />
+            </LinearLayout>
+        </LinearLayout>
+        <com.example.faceblur.ui.widget.DetectionPreviewFrame android:id="@+id/card_preview"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="73dp"
+            android:background="@drawable/detection_preview_bg" android:clipToOutline="true">
+            <ImageView android:id="@+id/img_preview" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:scaleType="centerCrop" android:contentDescription="Selected media" />
+            <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="#87000000" />
+            <ImageView android:id="@+id/scan_icon" android:layout_width="79dp" android:layout_height="79dp"
+                android:layout_gravity="center" android:src="@drawable/detection_scan" android:importantForAccessibility="no" />
+            <FrameLayout android:id="@+id/error_overlay" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_gravity="center" android:translationY="-20dp" android:gravity="center_horizontal"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="44dp" android:layout_height="44dp">
+                        <ImageView android:layout_width="36dp" android:layout_height="36dp" android:layout_gravity="center"
+                            android:src="@drawable/detection_no_face" android:importantForAccessibility="no" />
+                        <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+                            android:src="@drawable/detection_outline" android:importantForAccessibility="no" />
+                    </FrameLayout>
+                    <TextView android:id="@+id/error_title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:fontFamily="@font/visby_round_demibold" android:textSize="16sp"
+                        android:textColor="#F7F7F7" android:text="No face Detected" android:gravity="center" />
+                    <TextView android:id="@+id/error_message" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp" android:fontFamily="@font/visby_round_regular" android:textSize="10sp"
+                        android:textColor="#D8D8D8" android:text="We couldn’t automatically&#10;detect any faces in this photo." android:gravity="center" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/btn_retry" android:layout_width="115dp" android:layout_height="35dp"
+                    android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="31dp"
+                    android:background="@drawable/detection_retry_bg" android:gravity="center" android:orientation="horizontal"
+                    android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/detection_retry"
+                        android:importantForAccessibility="no" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp"
+                        android:fontFamily="@font/visby_round_demibold" android:textSize="12sp" android:textColor="#EFEFEF" android:text="Try Again" />
+                </LinearLayout>
+            </FrameLayout>
+        </com.example.faceblur.ui.widget.DetectionPreviewFrame>
+        <LinearLayout android:id="@+id/progress_content" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="32dp" android:orientation="vertical" android:gravity="center_horizontal">
+            <TextView android:id="@+id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="@font/visby_round_demibold" android:textSize="24sp" android:textColor="#842CFF" android:text="Scanning…" />
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/analysis_progress"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp" android:layout_marginTop="12dp" android:indeterminate="true"
+                app:indicatorColor="#842CFF" app:trackColor="#E6D7FB" app:trackThickness="7dp" app:trackCornerRadius="4dp" />
+            <TextView android:id="@+id/tv_progress_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:fontFamily="@font/visby_round_regular" android:textSize="10sp" android:textColor="#6C6C6C" android:text="Please wait a moment..." />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/video_metrics" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:orientation="horizontal" android:visibility="gone">
+            <LinearLayout android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1"
+                android:layout_marginEnd="6dp" android:background="@drawable/video_metric_card" android:gravity="center_vertical"
+                android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="4dp">
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/video_metric_faces_1_857"
+                    android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp"
+                    android:orientation="vertical">
+                    <TextView android:id="@+id/tv_faces_found" android:layout_width="wrap_content" android:layout_height="17dp"
+                        android:fontFamily="@font/visby_round_bold" android:includeFontPadding="false" android:textSize="14sp"
+                        android:textColor="#626262" android:text="0" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="12dp" android:fontFamily="@font/visby_round_medium"
+                        android:includeFontPadding="false" android:textSize="10sp" android:textColor="#727272" android:text="Faces found" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1"
+                android:layout_marginStart="6dp" android:layout_marginEnd="6dp" android:background="@drawable/video_metric_card" android:gravity="center_vertical"
+                android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="4dp">
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/video_metric_processed_1_863"
+                    android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
+                    android:orientation="vertical">
+                    <TextView android:id="@+id/tv_frames_processed" android:layout_width="wrap_content" android:layout_height="14dp"
+                        android:fontFamily="@font/visby_round_bold" android:includeFontPadding="false" android:textSize="12sp"
+                        android:textColor="#626262" android:text="0" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="12dp" android:fontFamily="@font/visby_round_medium"
+                        android:includeFontPadding="false" android:textSize="10sp" android:textColor="#727272" android:text="Processed" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1"
+                android:layout_marginStart="6dp" android:background="@drawable/video_metric_card" android:gravity="center_vertical"
+                android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="4dp">
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/video_metric_tracking_1_870"
+                    android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp"
+                    android:orientation="vertical">
+                    <TextView android:id="@+id/tv_tracking_status" android:layout_width="wrap_content" android:layout_height="14dp"
+                        android:fontFamily="@font/visby_round_bold" android:includeFontPadding="false" android:textSize="12sp"
+                        android:textColor="#626262" android:text="Tracking" />
+                    <TextView android:id="@+id/tv_tracking_status_value" android:layout_width="wrap_content" android:layout_height="12dp"
+                        android:fontFamily="@font/visby_round_medium" android:includeFontPadding="false" android:textSize="10sp"
+                        android:textColor="#727272" android:text="In Progress" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/info_card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="96dp" android:layout_marginTop="70dp" android:background="@drawable/detection_info_bg"
+            android:padding="15dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="50dp" android:layout_height="50dp" android:src="@drawable/detection_working"
+                android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="18dp" android:orientation="vertical">
+                <TextView android:id="@+id/tv_info_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/visby_round_demibold"
+                    android:textSize="12sp" android:textColor="#525151" android:text="AI is working" />
+                <TextView android:id="@+id/tv_info_body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp"
+                    android:fontFamily="@font/visby_round_regular" android:textSize="10sp" android:textColor="#707070"
+                    android:text="This may take a few seconds&#10;depending on the number of faces." />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/error_actions" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="46dp" android:orientation="vertical" android:visibility="gone">
+            <LinearLayout android:id="@+id/btn_manual" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="58dp" android:padding="8dp" android:background="@drawable/detection_primary_bg"
+                android:gravity="center" android:orientation="horizontal" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="23dp" android:layout_height="23dp" android:src="@drawable/detection_manual"
+                    android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="11dp" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/visby_round_demibold"
+                        android:textSize="14sp" android:textColor="#ECECEC" android:text="Select Face Manually" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/visby_round_medium"
+                        android:textSize="10sp" android:textColor="#E7E5E5" android:text="Blur faces by selecting them yourself" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/btn_choose" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="58dp" android:layout_marginTop="15dp" android:padding="8dp"
+                android:background="@drawable/detection_secondary_bg" android:gravity="center" android:orientation="horizontal"
+                android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/detection_photo"
+                    android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="11dp" android:orientation="vertical">
+                    <TextView android:id="@+id/choose_title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:fontFamily="@font/visby_round_demibold" android:textSize="14sp" android:textColor="#777777" android:text="Choose Another Photo" />
+                    <TextView android:id="@+id/choose_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:fontFamily="@font/visby_round_medium" android:textSize="10sp" android:textColor="#A7A7A7"
+                        android:text="Select a different photo from your gallery" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+        <LinearLayout android:id="@+id/privacy_note" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40dp"
+            android:gravity="center" android:orientation="horizontal">
+            <ImageView android:layout_width="9dp" android:layout_height="11dp" android:src="@drawable/detection_privacy"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/tv_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp"
+                android:fontFamily="@font/visby_round_regular" android:textSize="10sp" android:textColor="#8F8F8F"
+                android:gravity="center" android:text="Your photos are private and never leave your device." />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

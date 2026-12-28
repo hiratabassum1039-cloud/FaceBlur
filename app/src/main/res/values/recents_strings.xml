@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recents_title">Recents</string>
+    <string name="recents_subtitle">Your recently edited photos and videos</string>
+    <string name="recents_search_hint">Search recent edits...</string>
+    <string name="recents_clear_search">Clear</string>
+    <string name="recents_filter_all">All</string>
+    <string name="recents_filter_faces">Blur Faces</string>
+    <string name="recents_filter_background">Blur Background</string>
+    <string name="recents_filter_menu">Filter recent edits</string>
+    <string name="recents_options">Recent edit options</string>
+    <string name="recents_empty_title">No recent edits yet</string>
+    <string name="recents_empty_description">Your edited photos and videos will appear here.\nStart by selecting an image or video and applying a blur effect.</string>
+    <string name="recents_no_match">No matching edits</string>
+    <string name="recents_no_match_description">Try another search or filter.</string>
+</resources>

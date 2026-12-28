@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/export_sheet"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="50dp">
+
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/export_handle" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:overScrollMode="ifContentScrolls">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="19dp"
+                android:fontFamily="@font/visby_round_bold"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="Save &amp; Export"
+                android:textColor="#6F6F6F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:minHeight="12dp"
+                android:fontFamily="@font/visby_round_regular"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="Choose a format for saving your photo."
+                android:textColor="#727272"
+                android:textSize="10sp" />
+
+            <include
+                android:id="@+id/format_jpeg"
+                layout="@layout/item_export_format"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" />
+
+            <include
+                android:id="@+id/format_jpeg_high"
+                layout="@layout/item_export_format"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" />
+
+            <include
+                android:id="@+id/format_png"
+                layout="@layout/item_export_format"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/export_error"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:accessibilityLiveRegion="polite"
+                android:fontFamily="@font/visby_round_medium"
+                android:gravity="center"
+                android:textColor="#A3233F"
+                android:textSize="12sp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/btn_save_photo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:minHeight="42dp"
+        android:background="@drawable/manual_action"
+        android:focusable="true"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/save_icon"
+            android:layout_width="11.5dp"
+            android:layout_height="13.5dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/export_save" />
+
+        <ProgressBar
+            android:id="@+id/loading"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:indeterminateTint="#FFFFFF"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/save_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:accessibilityLiveRegion="polite"
+            android:fontFamily="@font/visby_round_bold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="Save Photo"
+            android:textColor="#EBEBEB"
+            android:textSize="14sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+    <!-- Pixelated mosaic grid -->
+    <path
+        android:fillColor="#9A9A9A"
+        android:pathData="M2,2h4v4H2V2z M8,2h4v4H8V2z M14,2h2v4h-2V2z M2,8h4v4H2V8z M8,8h4v4H8V8z M14,8h2v4h-2V8z M2,14h4v2H2V14z M8,14h4v2H8V14z M14,14h2v2h-2V14z"/>
+</vector>

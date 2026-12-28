@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_primary">#842CFF</color>
+    <color name="purple_light">#CDA9FF</color>
+    <color name="bg_app">#F7F7F7</color>
+    <color name="bg_card">#FBFBFB</color>
+    <color name="bg_card_alt">#FAFAFA</color>
+    <color name="text_primary">#484747</color>
+    <color name="text_secondary">#737373</color>
+    <color name="text_dark">#3D3D3D</color>
+    <color name="text_muted">#6F6F6F</color>
+    <color name="text_title_grey">#575757</color>
+    <color name="border_dashed">#DBDBDB</color>
+    <color name="card_title_grey">#696969</color>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <!-- Share / export tray icon -->
+    <path
+        android:fillColor="#717171"
+        android:pathData="M10,2 a1,1 0,0 1 1,1 v7.586 l2.293,-2.293 a1,1 0,0 1 1.414,1.414 l-4,4 a1,1 0,0 1 -1.414,0 l-4,-4 a1,1 0,1 1 1.414,-1.414 L9,10.586 V3 a1,1 0,0 1 1,-1 z M3,14 a1,1 0,0 1 1,1 v1 h12 v-1 a1,1 0,1 1 2,0 v2 a1,1 0,0 1 -1,1 H3 a1,1 0,0 1 -1,-1 v-2 a1,1 0,0 1 1,-1 z"/>
+</vector>

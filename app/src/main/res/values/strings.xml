@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">FaceBlur</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">Home</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet.</string>
+
+    <string name="brand_face">Face</string>
+    <string name="brand_blur">Blur</string>
+    <string name="hero_headline">Protect Privacy\nBlur Faces Instantly</string>
+    <string name="hero_subtitle">AI detects faces and lets you\nblur with a tap.</string>
+    <string name="btn_import_media">Import Image/Video</string>
+    <string name="section_quick_actions">Quick Actions</string>
+    <string name="action_blur_faces_title">Blur Faces</string>
+    <string name="action_blur_faces_subtitle">Auto detect &amp; blur faces</string>
+    <string name="action_blur_bg_title">Blur Background</string>
+    <string name="action_blur_bg_subtitle">Blur the background</string>
+    <string name="action_blur_media_title">Blur Media</string>
+    <string name="action_blur_media_subtitle">Detect &amp; blur faces across your Image/Video</string>
+    <string name="section_recent_edits">Recent Edits</string>
+    <string name="recent_empty_title">No edits yet</string>
+    <string name="recent_empty_subtitle">Your recent edited photos will appear here.\nStart editing to see your work in this section</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="see_all">See All</string>
+</resources>

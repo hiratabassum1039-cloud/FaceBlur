@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_app"
+    android:focusableInTouchMode="true"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    tools:context=".ui.RecentsFragment">
+
+    <TextView
+        android:id="@+id/tv_recents_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:fontFamily="@font/visby_round_demibold"
+        android:includeFontPadding="false"
+        android:text="@string/recents_title"
+        android:textColor="#747474"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_recents_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:fontFamily="@font/visby_round_medium"
+        android:includeFontPadding="false"
+        android:text="@string/recents_subtitle"
+        android:textColor="#747474"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_recents_title" />
+
+    <LinearLayout
+        android:id="@+id/search_bar_container"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_search_input"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_recents_subtitle">
+        <ImageView
+            android:layout_width="31dp"
+            android:layout_height="31dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/recents_search" />
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:fontFamily="@font/visby_round_medium"
+            android:hint="@string/recents_search_hint"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="14sp" />
+        <TextView
+            android:id="@+id/btn_clear_search"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:fontFamily="@font/visby_round_demibold"
+            android:text="@string/recents_clear_search"
+            android:textColor="@color/purple_primary"
+            android:textSize="12sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/filter_row"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/search_bar_container">
+        <TextView
+            android:id="@+id/chip_all"
+            android:layout_width="55dp"
+            android:layout_height="28dp"
+            android:background="@drawable/recents_filter_chip"
+            android:fontFamily="@font/visby_round_demibold"
+            android:gravity="center"
+            android:text="@string/recents_filter_all"
+            android:textColor="@color/recents_filter_text"
+            android:textSize="10sp" />
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView
+            android:id="@+id/chip_faces"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="5"
+            android:background="@drawable/recents_filter_chip"
+            android:fontFamily="@font/visby_round_medium"
+            android:gravity="center"
+            android:text="@string/recents_filter_faces"
+            android:textColor="@color/recents_filter_text"
+            android:textSize="10sp" />
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView
+            android:id="@+id/chip_background"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="5"
+            android:background="@drawable/recents_filter_chip"
+            android:fontFamily="@font/visby_round_medium"
+            android:gravity="center"
+            android:text="@string/recents_filter_background"
+            android:textColor="@color/recents_filter_text"
+            android:textSize="10sp" />
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <FrameLayout
+            android:id="@+id/btn_filter_menu"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/recents_filter_menu">
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/recents_filter_circle" />
+            <ImageView
+                android:layout_width="17dp"
+                android:layout_height="9dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/recents_filter_lines" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_recents"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/filter_row"
+        tools:listitem="@layout/item_recent_edit" />
+
+    <LinearLayout
+        android:id="@+id/container_empty"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/filter_row">
+        <ImageView
+            android:layout_width="105dp"
+            android:layout_height="33dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/home_empty" />
+        <TextView
+            android:id="@+id/tv_empty_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/visby_round_demibold"
+            android:gravity="center"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+        <TextView
+            android:id="@+id/tv_empty_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/visby_round_regular"
+            android:gravity="center"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

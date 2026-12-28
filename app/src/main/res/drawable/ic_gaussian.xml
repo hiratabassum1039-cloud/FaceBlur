@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="19dp"
+    android:height="19dp"
+    android:viewportWidth="19"
+    android:viewportHeight="19">
+    <!-- Dashed circle or soft blur representation -->
+    <path
+        android:fillColor="#842CFF"
+        android:pathData="M9.5,2 A7.5,7.5 0,1 1 2,9.5 A7.5,7.5 0,0 1 9.5,2 z M9.5,5 A4.5,4.5 0,1 0 14,9.5 A4.5,4.5 0,0 0 9.5,5 z"/>
+</vector>

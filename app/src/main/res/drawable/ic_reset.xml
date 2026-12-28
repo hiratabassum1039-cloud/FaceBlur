@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <!-- Reset circular arrow -->
+    <path
+        android:fillColor="#842CFF"
+        android:pathData="M8,2 a6,6 0,1 1 -4.24,1.76 L2.34,2.34 A1,1 0,0 1 4,1.63 V5.5 a0.5,0.5 0,0 1 -0.5,0.5 H0.2 a1,1 0,0 1 -0.71,-1.71 L1.05,2.73 A8,8 0,1 0 8,0 a8,8 0,0 0 -8,8 a1,1 0,1 0 2,0 a6,6 0,0 1 6,-6 z"/>
+</vector>

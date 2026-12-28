@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_unlock_premium">Unlock Premium</string>
+    <string name="settings_premium_description">Blur without limits with premium features.</string>
+    <string name="settings_buy_now">Buy Now</string>
+    <string name="settings_manage_plan">Manage Plan</string>
+    <string name="settings_premium_active">FaceBlur Premium</string>
+    <string name="settings_premium_active_description">Your premium subscription is active.</string>
+    <string name="settings_preferences">Preferences</string>
+    <string name="settings_auto_detection">Auto Face Detection</string>
+    <string name="settings_save_original">Save Original Photo</string>
+    <string name="settings_export_quality">Export Quality</string>
+    <string name="settings_theme">App Theme</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_privacy_security">Privacy &amp; Security</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_security">Data Security</string>
+    <string name="settings_cache">Clear Cache</string>
+    <string name="settings_support">Support</string>
+    <string name="settings_help">Help &amp; FAQ</string>
+    <string name="settings_contact">Contact Us</string>
+    <string name="settings_rate">Rate Us</string>
+</resources>

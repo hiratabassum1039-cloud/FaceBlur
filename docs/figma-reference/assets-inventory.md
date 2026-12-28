@@ -1,0 +1,214 @@
+# Asset inventory
+
+Original Figma context asset references, deduplicated by exported filename. Asset names and source frames are recorded below. Exported and signature-checked 202 assets. Figma returned five JPEG files under PNG names; these were given .jpg extensions without changing their bytes. Files are original context exports, including vector groups. Do not substitute icons or illustrations.
+
+- [095413ffd273c417.png](assets/095413ffd273c417.png) · imgUnsplashHaNi1RsZ6Nc · `1:73`, `1:183`
+- [f1f6e2c4ef4bcbdb.png](assets/f1f6e2c4ef4bcbdb.png) · imgUnsplashHaNi1RsZ6Nc1 · `1:73`, `1:183`
+- [51832849152c09f6.svg](assets/51832849152c09f6.svg) · imgGroup468 · `1:73`, `1:183`
+- [7cd53a7e310b4e3b.svg](assets/7cd53a7e310b4e3b.svg) · imgVector · `1:73`, `1:183`
+- [86bfc2cfdbcf080a.svg](assets/86bfc2cfdbcf080a.svg) · imgGroup1000005291 · `1:73`, `1:183`
+- [37c7ad38aab71ce7.svg](assets/37c7ad38aab71ce7.svg) · imgGroup1000005293 · `1:73`, `1:183`, `1:357`, `1:513`
+- [f46f5aa2b40ca612.svg](assets/f46f5aa2b40ca612.svg) · imgGroup1000005322 · `1:73`, `1:183`, `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [1f9782581e8ef848.svg](assets/1f9782581e8ef848.svg) · imgGroup1000005468 · `1:73`
+- [db337979fa7ea55d.svg](assets/db337979fa7ea55d.svg) · imgRightSide · `1:73`, `1:183`, `1:357`, `1:513`, `1:669`, `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [e47b5182434480fb.svg](assets/e47b5182434480fb.svg) · imgGroup1000005379 · `1:73`, `1:183`
+- [14e27ad6654d8d10.svg](assets/14e27ad6654d8d10.svg) · imgVector1 · `1:73`, `1:183`
+- [c5247fc8556c7d24.svg](assets/c5247fc8556c7d24.svg) · imgGroup1000005384 · `1:73`, `1:183`
+- [5ee4f6e1f4ff1a46.svg](assets/5ee4f6e1f4ff1a46.svg) · imgGroup1000005522 · `1:73`, `1:183`
+- [742a2ff4cd6c9b5e.svg](assets/742a2ff4cd6c9b5e.svg) · imgGroup · `1:73`, `1:183`
+- [ecabdbbe1c960537.png](assets/ecabdbbe1c960537.png) · imgRectangle40 · `1:183`
+- [1ad130498c296251.png](assets/1ad130498c296251.png) · imgUnsplashZnHrNtwXg6Q · `1:183`
+- [0c184792aa870ea8.png](assets/0c184792aa870ea8.png) · imgRectangle39 · `1:183`
+- [14d486e4627bc6ce.jpg](assets/14d486e4627bc6ce.jpg) · imgRectangle30 · `1:183`, `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [9a6d398cfdb0daa4.png](assets/9a6d398cfdb0daa4.png) · imgRectangle26 · `1:183`
+- [b28e5e770baa7b99.jpg](assets/b28e5e770baa7b99.jpg) · imgRectangle32 · `1:183`, `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [a685f0ec5ee24ae1.png](assets/a685f0ec5ee24ae1.png) · imgRectangle28 · `1:183`
+- [b9a38859d0e14626.jpg](assets/b9a38859d0e14626.jpg) · imgRectangle31, imgRectangle33 · `1:183`, `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [1629877a712fea96.png](assets/1629877a712fea96.png) · imgRectangle27 · `1:183`
+- [72d0787926b225d7.svg](assets/72d0787926b225d7.svg) · imgNotoSmilingFace · `1:183`
+- [882025b0479d1b99.svg](assets/882025b0479d1b99.svg) · imgNotoSmilingFace1 · `1:183`
+- [dbd8e687b7113427.svg](assets/dbd8e687b7113427.svg) · imgGroup1 · `1:183`
+- [cba0690008846b8d.svg](assets/cba0690008846b8d.svg) · imgGroup444 · `1:357`
+- [807b92f146c3e0f9.svg](assets/807b92f146c3e0f9.svg) · imgGroup1000005291 · `1:357`, `1:513`, `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [7c12e2b16d59dfe2.svg](assets/7c12e2b16d59dfe2.svg) · imgGroup1000005292 · `1:357`, `1:513`
+- [da756bb84f2520a7.svg](assets/da756bb84f2520a7.svg) · imgGroup · `1:357`, `1:513`
+- [dd16ce14e886d9d0.svg](assets/dd16ce14e886d9d0.svg) · imgLine40 · `1:357`, `1:513`
+- [76f076c8660fec65.svg](assets/76f076c8660fec65.svg) · imgVector · `1:357`, `1:513`
+- [d8f3b3fa18115a62.svg](assets/d8f3b3fa18115a62.svg) · imgVector1 · `1:357`, `1:513`
+- [7aa3c80559d231d1.svg](assets/7aa3c80559d231d1.svg) · imgVector2 · `1:357`, `1:513`
+- [b65ef0b4528bb06e.svg](assets/b65ef0b4528bb06e.svg) · imgGroup446 · `1:357`, `1:513`
+- [8d23a82fc672af40.svg](assets/8d23a82fc672af40.svg) · imgGroup1000005493 · `1:357`, `1:513`
+- [11ff531941f21a86.svg](assets/11ff531941f21a86.svg) · imgGroup442 · `1:357`
+- [9cbd53a4bc51bc4b.svg](assets/9cbd53a4bc51bc4b.svg) · imgGroup1000005492 · `1:357`, `1:513`
+- [5ec82f4dabe14596.svg](assets/5ec82f4dabe14596.svg) · imgVector3 · `1:357`, `1:513`
+- [a152c6c7b8f1b666.svg](assets/a152c6c7b8f1b666.svg) · imgGroup1000005488 · `1:357`, `1:513`
+- [a90593275c770274.svg](assets/a90593275c770274.svg) · imgGroup1000005494 · `1:357`, `1:513`
+- [c61596dced7f0328.svg](assets/c61596dced7f0328.svg) · imgGroup1000005496 · `1:357`, `1:513`
+- [a5340d3118fdca33.svg](assets/a5340d3118fdca33.svg) · imgGroup1000005495 · `1:357`, `1:513`
+- [a1701ed0d6d73ecb.svg](assets/a1701ed0d6d73ecb.svg) · imgGroup1000005497 · `1:357`, `1:513`
+- [4602ea1a05873346.svg](assets/4602ea1a05873346.svg) · imgGroup1000005498 · `1:357`, `1:513`
+- [5b5162f163e09d1a.svg](assets/5b5162f163e09d1a.svg) · imgGroup1000005499 · `1:357`, `1:513`
+- [c13e3bc894de52b4.svg](assets/c13e3bc894de52b4.svg) · imgGroup1000005491 · `1:357`, `1:513`
+- [49658521e34c08a0.svg](assets/49658521e34c08a0.svg) · imgVector4 · `1:357`, `1:513`
+- [a3379298bf6440c2.svg](assets/a3379298bf6440c2.svg) · imgGroup1000005489 · `1:357`, `1:513`
+- [661027f1056f5b6e.svg](assets/661027f1056f5b6e.svg) · imgGroup450 · `1:357`, `1:513`
+- [b0167b5d44a506d0.svg](assets/b0167b5d44a506d0.svg) · imgVector5 · `1:357`
+- [edac28dfd221897a.svg](assets/edac28dfd221897a.svg) · imgGroup444 · `1:513`
+- [8c4fabf61b48ab79.svg](assets/8c4fabf61b48ab79.svg) · imgVector5 · `1:513`
+- [3381e617e05a7116.svg](assets/3381e617e05a7116.svg) · imgGroup442 · `1:513`, `1:1237`, `1:1442`, `1:1647`
+- [b94d217f08bb7708.png](assets/b94d217f08bb7708.png) · imgChatGptImageJul62026055453Pm1 · `1:669`
+- [7d625aff8e6beec2.svg](assets/7d625aff8e6beec2.svg) · imgVector · `1:669`
+- [e5d37acd2a207677.svg](assets/e5d37acd2a207677.svg) · imgVector1 · `1:669`
+- [7455cd87809dc287.svg](assets/7455cd87809dc287.svg) · imgVector2 · `1:669`
+- [2b13e74402ec28c8.svg](assets/2b13e74402ec28c8.svg) · imgLine39 · `1:669`
+- [d1e42faf5a729b9a.svg](assets/d1e42faf5a729b9a.svg) · imgMynauiCalendar · `1:669`
+- [1aa9cb03c28bb91a.svg](assets/1aa9cb03c28bb91a.svg) · imgEllipse1165, imgEllipse1166 · `1:669`, `3:214`
+- [3b1c452da90ae393.svg](assets/3b1c452da90ae393.svg) · imgMdiLightClock · `1:669`
+- [52e354ef65893296.svg](assets/52e354ef65893296.svg) · imgVector3 · `1:669`
+- [ebb3d974c3bff743.svg](assets/ebb3d974c3bff743.svg) · imgLine43 · `1:669`
+- [087620f68e30c413.svg](assets/087620f68e30c413.svg) · imgGroup1000005300 · `1:669`
+- [d8b3030ac027a007.svg](assets/d8b3030ac027a007.svg) · imgGroup1000005281 · `1:669`
+- [872131a888144be2.svg](assets/872131a888144be2.svg) · imgFrame1234571550 · `1:669`
+- [bdbaf233abfd3ecb.png](assets/bdbaf233abfd3ecb.png) · imgRectangle73 · `1:759`, `1:803`, `1:879`, `1:945`, `1:990`, `1:1929`, `1:2043`, `1:2160`, `1:2277`, `1:2421`, `3:214`
+- [f2c70497abd28bc8.svg](assets/f2c70497abd28bc8.svg) · imgCellularConnection · `1:759`, `1:803`, `1:879`, `1:945`, `1:990`, `1:1101`, `1:1237`, `1:1442`, `1:1647`, `1:1841`, `1:1929`, `1:2043`, `1:2160`, `1:2277`, `1:2421`, `3:214`
+- [fc870502dde6f447.svg](assets/fc870502dde6f447.svg) · imgWifi · `1:759`, `1:803`, `1:879`, `1:945`, `1:990`, `1:1101`, `1:1237`, `1:1442`, `1:1647`, `1:1841`, `1:1929`, `1:2043`, `1:2160`, `1:2277`, `1:2421`, `3:214`
+- [60cac7f03141ccf9.svg](assets/60cac7f03141ccf9.svg) · imgBattery · `1:759`, `1:803`, `1:879`, `1:945`, `1:990`, `1:1101`, `1:1237`, `1:1442`, `1:1647`, `1:1841`, `1:1929`, `1:2043`, `1:2160`, `1:2277`, `1:2421`, `3:214`
+- [64cd350c440faa7f.svg](assets/64cd350c440faa7f.svg) · imgGroup1000005328 · `1:759`, `1:803`
+- [7a40d593ad9f18f2.svg](assets/7a40d593ad9f18f2.svg) · imgGroup1000005332 · `1:759`
+- [4354f03c1523d22c.svg](assets/4354f03c1523d22c.svg) · imgFrame1234571550, imgFrame1234571629 · `1:759`, `1:803`, `1:879`, `1:945`, `1:990`, `1:1101`, `1:1237`, `1:1442`, `1:1647`, `1:1841`
+- [e775c7a7ee324eed.svg](assets/e775c7a7ee324eed.svg) · imgVector, imgVector2, imgVector3, imgVector5, imgVector4, imgVector1 · `1:759`, `1:803`, `1:879`, `1:945`, `1:1101`, `1:1237`, `1:1442`, `1:1647`, `1:1841`, `1:1929`, `1:2043`, `1:2160`, `1:2277`, `1:2421`
+- [bcce258c4bf3802e.svg](assets/bcce258c4bf3802e.svg) · imgGroup1000005332 · `1:803`
+- [24ee9fd7b87a1216.svg](assets/24ee9fd7b87a1216.svg) · imgVector · `1:803`
+- [1400d7c7d536fd39.svg](assets/1400d7c7d536fd39.svg) · imgVector1 · `1:803`
+- [3b9538dcde03e3be.svg](assets/3b9538dcde03e3be.svg) · imgGroup1000005394 · `1:803`
+- [6fa464fd20804062.svg](assets/6fa464fd20804062.svg) · imgGroup1000005453 · `1:879`
+- [8aa37e4bfc9d7af7.svg](assets/8aa37e4bfc9d7af7.svg) · imgGroup1000005457 · `1:879`
+- [60ea3f58c615a4f1.svg](assets/60ea3f58c615a4f1.svg) · imgGroup1000005456 · `1:879`
+- [66589a456bc80a9e.svg](assets/66589a456bc80a9e.svg) · imgGroup1000005455 · `1:879`
+- [6f53dbafd4167295.svg](assets/6f53dbafd4167295.svg) · imgGroup · `1:879`
+- [d64b2887cd94bfa4.svg](assets/d64b2887cd94bfa4.svg) · imgEllipse20 · `1:879`
+- [9a3cfbe3072d355b.svg](assets/9a3cfbe3072d355b.svg) · imgGroup1000005476 · `1:879`
+- [0b6f5f2189905c32.svg](assets/0b6f5f2189905c32.svg) · imgVector1 · `1:879`
+- [35119296d4ad3d24.svg](assets/35119296d4ad3d24.svg) · imgVector · `1:945`
+- [f320f677d7e1e75f.svg](assets/f320f677d7e1e75f.svg) · imgVector1 · `1:945`
+- [04fb997981b8c354.svg](assets/04fb997981b8c354.svg) · imgGroup · `1:945`
+- [1df3a569877d9ddb.svg](assets/1df3a569877d9ddb.svg) · imgVector2 · `1:945`
+- [99079d80a9118058.png](assets/99079d80a9118058.png) · imgRectangle74 · `1:990`, `1:1101`
+- [75bba72bdc152f27.svg](assets/75bba72bdc152f27.svg) · imgVector · `1:990`
+- [62fed6be196b4501.svg](assets/62fed6be196b4501.svg) · imgVector1, imgVector3 · `1:990`, `1:1101`
+- [f189c771845f1e55.svg](assets/f189c771845f1e55.svg) · imgLine32, imgLine37 · `1:990`, `1:1101`, `1:1841`
+- [a497ccef45ecb2d9.svg](assets/a497ccef45ecb2d9.svg) · imgVector2 · `1:990`
+- [e113414095d2b94b.svg](assets/e113414095d2b94b.svg) · imgGroup1000005336, imgGroup1000005337 · `1:990`, `1:1101`
+- [3f3b7b7a98c17d74.svg](assets/3f3b7b7a98c17d74.svg) · imgGroup1000005337, imgGroup1000005336 · `1:990`, `1:1101`
+- [cfc1366bce742d55.svg](assets/cfc1366bce742d55.svg) · imgGroup1000005409 · `1:1101`
+- [7bf2d9280ebb01d9.svg](assets/7bf2d9280ebb01d9.svg) · imgVector · `1:1101`
+- [82477dd2bdb1c0cf.svg](assets/82477dd2bdb1c0cf.svg) · imgRectangle73 · `1:1101`
+- [ad76d029b4f0887c.svg](assets/ad76d029b4f0887c.svg) · imgVector1 · `1:1101`
+- [d252c7558c4f800a.svg](assets/d252c7558c4f800a.svg) · imgVector2 · `1:1101`
+- [af88b2985cfe6f36.svg](assets/af88b2985cfe6f36.svg) · imgVector4 · `1:1101`
+- [2fa1eb3ae948ac75.jpg](assets/2fa1eb3ae948ac75.jpg) · imgUnsplashRDeoVtE7VOs1 · `1:1237`, `1:1442`, `1:1647`, `1:1929`, `1:2043`, `1:2160`, `1:2277`
+- [2278852b643b6c74.png](assets/2278852b643b6c74.png) · imgEllipse1161 · `1:1237`, `1:2043`, `1:2421`, `3:214`
+- [a1141ed82f912107.svg](assets/a1141ed82f912107.svg) · imgUnsplashRDeoVtE7VOs · `1:1237`, `1:1442`, `1:1647`
+- [f56752c88628c2cf.svg](assets/f56752c88628c2cf.svg) · imgGroup1000005411 · `1:1237`, `1:1442`, `1:1647`
+- [27e55d327bce289e.svg](assets/27e55d327bce289e.svg) · imgVector · `1:1237`, `1:1442`, `1:1647`
+- [4ebe6a8854e54dcd.svg](assets/4ebe6a8854e54dcd.svg) · imgIconParkOutlineMosaic · `1:1237`, `1:1647`, `1:2043`, `1:2277`
+- [cf514a3097e06141.svg](assets/cf514a3097e06141.svg) · imgCarbonColorPalette · `1:1237`, `1:1442`
+- [244ec50ccd371e49.svg](assets/244ec50ccd371e49.svg) · imgGroup1000005177 · `1:1237`, `1:1442`
+- [bbcbe11e17313efd.svg](assets/bbcbe11e17313efd.svg) · imgGroup1000005178 · `1:1237`, `1:1442`
+- [530021025c973419.svg](assets/530021025c973419.svg) · imgLine44 · `1:1237`, `1:1442`
+- [be1137e9fbdd87c8.svg](assets/be1137e9fbdd87c8.svg) · imgVector1 · `1:1237`, `1:1442`, `1:1647`
+- [ea2ce5d191949cff.svg](assets/ea2ce5d191949cff.svg) · imgVector2 · `1:1237`, `1:1442`, `1:1647`
+- [43b12078a0d0cb4c.svg](assets/43b12078a0d0cb4c.svg) · imgRectnagle · `1:1237`, `1:1442`, `1:1647`
+- [5e034b464501a9fe.svg](assets/5e034b464501a9fe.svg) · imgGroup · `1:1237`, `1:1442`, `1:1647`
+- [68d1e83ba05c6eaa.svg](assets/68d1e83ba05c6eaa.svg) · imgGroup1000005332 · `1:1237`, `1:1442`, `1:1647`
+- [4727a40d34b88e76.svg](assets/4727a40d34b88e76.svg) · imgVector3 · `1:1237`, `1:1442`, `1:1647`
+- [1b55cbe0832568aa.png](assets/1b55cbe0832568aa.png) · imgEllipse1161 · `1:1442`, `1:1647`, `1:2160`, `1:2277`
+- [0a8001d3bc11f93f.svg](assets/0a8001d3bc11f93f.svg) · imgIconParkOutlineMosaic · `1:1442`, `1:2160`
+- [bca5b102d6e4cc81.svg](assets/bca5b102d6e4cc81.svg) · imgCarbonColorPalette · `1:1647`
+- [c7dc9918440c4b27.svg](assets/c7dc9918440c4b27.svg) · imgGroup1000005177 · `1:1647`
+- [851da4e487bdb653.svg](assets/851da4e487bdb653.svg) · imgEllipse1191 · `1:1841`
+- [c7e902d8409975e9.svg](assets/c7e902d8409975e9.svg) · imgEllipse1190 · `1:1841`
+- [19caecafecefa15f.svg](assets/19caecafecefa15f.svg) · imgVector · `1:1841`
+- [4931f1aef675e051.svg](assets/4931f1aef675e051.svg) · imgVector1 · `1:1841`
+- [59a146d9a3b51860.svg](assets/59a146d9a3b51860.svg) · imgVector2 · `1:1841`
+- [403fd092f78f1e21.svg](assets/403fd092f78f1e21.svg) · imgVector3 · `1:1841`
+- [acf389e234a4ef14.svg](assets/acf389e234a4ef14.svg) · imgGroup1000005444 · `1:1841`
+- [075f9fcdca128270.svg](assets/075f9fcdca128270.svg) · imgVector4 · `1:1841`
+- [96a01c2b60016119.svg](assets/96a01c2b60016119.svg) · imgGroup1000005445 · `1:1841`
+- [e280d2cce9443a41.svg](assets/e280d2cce9443a41.svg) · imgFrame1234571550 · `1:1929`
+- [6266b836b4ed0229.svg](assets/6266b836b4ed0229.svg) · imgVector · `1:1929`
+- [85ccf0e677291c3a.svg](assets/85ccf0e677291c3a.svg) · imgUnsplashRDeoVtE7VOs · `1:1929`, `1:2043`, `1:2160`, `1:2277`
+- [b6fcd26cf430f175.svg](assets/b6fcd26cf430f175.svg) · imgGroup67 · `1:1929`, `1:2043`, `1:2160`, `1:2277`
+- [5ee75613e994c26e.svg](assets/5ee75613e994c26e.svg) · imgVector1, imgVector · `1:1929`, `1:2043`, `1:2160`, `1:2277`
+- [b52d4ccdf36441d5.svg](assets/b52d4ccdf36441d5.svg) · imgEllipse1160 · `1:1929`
+- [4a9af05eb211470c.svg](assets/4a9af05eb211470c.svg) · imgEllipse1161 · `1:1929`
+- [badddc7e16c88413.svg](assets/badddc7e16c88413.svg) · imgVector2 · `1:1929`
+- [d3999aa0c358cb61.svg](assets/d3999aa0c358cb61.svg) · imgEllipse1159 · `1:1929`
+- [ea3e4502beb35c3b.svg](assets/ea3e4502beb35c3b.svg) · imgLine2 · `1:1929`, `1:2043`, `1:2160`, `1:2277`, `1:2421`, `3:214`
+- [9cf51f22a31126ca.svg](assets/9cf51f22a31126ca.svg) · imgGroup1000005177 · `1:1929`
+- [a32205266cc6a801.svg](assets/a32205266cc6a801.svg) · imgGroup154 · `1:2043`, `1:2160`, `1:2277`
+- [87ae512fffe61182.svg](assets/87ae512fffe61182.svg) · imgGroup203 · `1:2043`, `1:2160`, `1:2277`, `1:2421`, `3:214`
+- [0ce7ca330c4b8e0f.svg](assets/0ce7ca330c4b8e0f.svg) · imgGroup1000005177 · `1:2043`
+- [05d0dbdc592dbb04.svg](assets/05d0dbdc592dbb04.svg) · imgIcBaselineColorLens · `1:2043`, `1:2160`
+- [5e53460a6ee593c9.svg](assets/5e53460a6ee593c9.svg) · imgGroup · `1:2043`, `1:2160`, `1:2277`, `1:2421`
+- [5f488207aa1e8f73.svg](assets/5f488207aa1e8f73.svg) · imgGroup1000005177 · `1:2160`, `1:2277`
+- [ec70b19363798d23.svg](assets/ec70b19363798d23.svg) · imgIcBaselineColorLens · `1:2277`
+- [5bd42058b583ad3e.svg](assets/5bd42058b583ad3e.svg) · imgGroup170 · `1:2277`
+- [e2f63045b825d3f9.svg](assets/e2f63045b825d3f9.svg) · imgGroup1000005271 · `1:2277`
+- [9c3c8a5e88ba54d2.svg](assets/9c3c8a5e88ba54d2.svg) · imgGroup19418 · `1:2277`
+- [3f8027e46dde7cf5.svg](assets/3f8027e46dde7cf5.svg) · imgFrame162 · `1:2277`
+- [2e2d82dfbe769dd7.png](assets/2e2d82dfbe769dd7.png) · imgRectangle112028 · `1:2421`, `3:214`
+- [c73907613d0dc6a4.svg](assets/c73907613d0dc6a4.svg) · imgGroup154 · `1:2421`
+- [aa9eb83ceb5c4116.svg](assets/aa9eb83ceb5c4116.svg) · imgGroup1000005356 · `1:2421`
+- [c1daf845d2b03238.svg](assets/c1daf845d2b03238.svg) · imgGroup1000005177 · `1:2421`
+- [803ecf080e1de83d.svg](assets/803ecf080e1de83d.svg) · imgSolarRadialBlurOutline · `1:2421`, `3:214`
+- [28fa867127a16766.svg](assets/28fa867127a16766.svg) · imgComponent36 · `1:2421`, `3:214`
+- [388b37dbd1014c1c.svg](assets/388b37dbd1014c1c.svg) · imgVector · `1:2421`, `3:214`
+- [fa306ff7e96ac0b2.svg](assets/fa306ff7e96ac0b2.svg) · imgVector2 · `1:2421`
+- [a82319a9945034fd.jpg](assets/a82319a9945034fd.jpg) · imgChurchIn2022GoogleSearch10 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [cd8ac513edbbe023.png](assets/cd8ac513edbbe023.png) · imgChurchIn2022GoogleSearch11 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [35c24b0098e1d185.png](assets/35c24b0098e1d185.png) · imgChurchIn2022GoogleSearch13 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [7e2a41b3d80f74a7.svg](assets/7e2a41b3d80f74a7.svg) · imgGroup1000005293 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [158dc77176c1ee4d.svg](assets/158dc77176c1ee4d.svg) · imgLine35, imgLine36 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [7e43140cf53a809c.svg](assets/7e43140cf53a809c.svg) · imgRectangle31 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [0a47a3558bdd4278.svg](assets/0a47a3558bdd4278.svg) · imgNotoSmilingFace · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [0d2f3b92237dd64a.svg](assets/0d2f3b92237dd64a.svg) · imgGroup1000005375 · `1:2492`, `1:2724`, `1:2865`
+- [a056e45f1141af84.svg](assets/a056e45f1141af84.svg) · imgVector, imgVector1 · `1:2492`, `1:2616`, `1:2724`, `1:2865`, `1:3002`
+- [60d6c43f96d13876.svg](assets/60d6c43f96d13876.svg) · imgGroup1000004389 · `1:2492`, `1:2724`, `1:2865`
+- [66003e7bbff1c79c.svg](assets/66003e7bbff1c79c.svg) · imgGroup1000005542 · `1:2492`
+- [59dcfe4984eab188.svg](assets/59dcfe4984eab188.svg) · imgLine35 · `1:2616`
+- [6a36b6cb56d40702.svg](assets/6a36b6cb56d40702.svg) · imgFamiconsArrowBackOutline · `1:2616`
+- [3e7ae9344a44016e.svg](assets/3e7ae9344a44016e.svg) · imgVector1 · `1:2724`
+- [1ff0565425290e7b.svg](assets/1ff0565425290e7b.svg) · imgVector2 · `1:2724`
+- [bb4ac9ac5066a6ba.svg](assets/bb4ac9ac5066a6ba.svg) · imgIcon · `1:2724`
+- [8581b288247d4d91.svg](assets/8581b288247d4d91.svg) · imgGroup1000004392 · `1:2724`
+- [b6e1da72404fc2a2.svg](assets/b6e1da72404fc2a2.svg) · imgGroup1000005543 · `1:2724`
+- [a6f190c6f4418983.svg](assets/a6f190c6f4418983.svg) · imgEllipse4 · `1:2865`
+- [29d0f1e973a97722.svg](assets/29d0f1e973a97722.svg) · imgVector1 · `1:2865`
+- [59591d1cb8f5048f.svg](assets/59591d1cb8f5048f.svg) · imgVector2 · `1:2865`
+- [59bf0276fa09c976.svg](assets/59bf0276fa09c976.svg) · imgVector3 · `1:2865`
+- [3764e617e7a0f2ac.svg](assets/3764e617e7a0f2ac.svg) · imgGroup1000005541 · `1:2865`
+- [e42541984fac8554.svg](assets/e42541984fac8554.svg) · imgEllipse1185 · `1:3002`
+- [360cb9443adb679c.svg](assets/360cb9443adb679c.svg) · imgVector · `1:3002`
+- [36c1c223edd68f70.svg](assets/36c1c223edd68f70.svg) · imgGroup1000005375 · `1:3002`
+- [5f3add772ce72989.svg](assets/5f3add772ce72989.svg) · imgGroup76 · `1:3002`
+- [e4a33e191e4ca2ce.svg](assets/e4a33e191e4ca2ce.svg) · imgGroup1000005177 · `3:214`
+- [a122095c97bfd088.svg](assets/a122095c97bfd088.svg) · imgGroup154 · `3:214`
+- [04a0e74f3d930ec3.svg](assets/04a0e74f3d930ec3.svg) · imgGroup1000004901 · `3:214`
+- [3e62b13e4d54668d.svg](assets/3e62b13e4d54668d.svg) · imgGroup1000004930 · `3:214`
+- [194d17726065e021.svg](assets/194d17726065e021.svg) · imgComponent9 · `3:214`
+- [cbd091ae41e1fa92.svg](assets/cbd091ae41e1fa92.svg) · imgVector2 · `3:214`
+- [6aaba040fee00a48.svg](assets/6aaba040fee00a48.svg) · imgVector1 · `3:214`
+- [8d4505a27dced87d.svg](assets/8d4505a27dced87d.svg) · imgLine30 · `3:214`
+- [608526a441b59d00.svg](assets/608526a441b59d00.svg) · imgGroup1000005277 · `3:214`
+- [731f2ae6bf94cdba.svg](assets/731f2ae6bf94cdba.svg) · imgVector3 · `3:214`
+- [afdb734daab7f19d.svg](assets/afdb734daab7f19d.svg) · imgVector4 · `3:214`
+- [fa0cee17bbea4985.svg](assets/fa0cee17bbea4985.svg) · imgVector5 · `3:214`
+
+
+
+
+## Export limits
+
+All 202 distinct asset URLs exposed in the frame contexts were downloaded. Native Figma shapes and text are documented in the screen files. Original font binaries and any underlying source files beyond the exported PNG, JPEG and SVG assets were unavailable. Some SVGs represent entire groups. The exports preserve the returned bytes.
+

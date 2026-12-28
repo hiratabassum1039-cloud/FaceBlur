@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout
+        android:id="@+id/row_body" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="47dp" android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingStart="11dp" android:paddingEnd="20dp"
+        android:foreground="?android:attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/row_icon" android:layout_width="27dp" android:layout_height="27dp"
+            android:importantForAccessibility="no" />
+        <TextView
+            android:id="@+id/row_label" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="13dp" android:layout_marginEnd="6dp"
+            android:fontFamily="@font/visby_round_medium" android:textColor="#616161" android:textSize="12.5sp" />
+        <com.example.faceblur.ui.widget.SettingsSwitch
+            android:id="@+id/switch_control" android:layout_width="48dp" android:layout_height="42dp"
+            android:button="@null" android:background="@null" android:saveEnabled="false"
+            android:backgroundTint="@null" android:visibility="gone" />
+        <TextView
+            android:id="@+id/row_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:fontFamily="@font/visby_round_demibold" android:textColor="#888888" android:textSize="10sp"
+            android:visibility="gone" />
+        <ImageView
+            android:id="@+id/row_arrow" android:layout_width="9dp" android:layout_height="9dp"
+            android:layout_marginStart="8dp" android:importantForAccessibility="no" android:visibility="gone" />
+    </LinearLayout>
+    <View
+        android:id="@+id/row_divider" android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginStart="14dp" android:layout_marginEnd="10dp" android:background="#E4E4E4" />
+</LinearLayout>
