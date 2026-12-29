@@ -1,111 +1,235 @@
-# FaceBlur – AI-Powered Face Blurring Android App
+# FaceBlur – AI-Powered Face Blurring Android Application
 
-FaceBlur is an Android application developed to help users protect privacy by detecting and blurring faces in images and videos. It combines automatic face detection with manual selection and multiple blur effects, allowing users to control how their media is edited.
+## Project Overview
+
+FaceBlur is an Android application developed to help users protect personal privacy by detecting and blurring faces in images and videos. The application uses Google ML Kit Face Detection to identify faces and provides automatic and manual selection options for controlled editing.
+
+Users can choose specific faces, apply different blur effects, preview the results, and export the processed media directly from their devices.
+
+## Problem Statement
+
+Sharing images and videos online can unintentionally expose the identities of people appearing in the content. Manually hiding faces using conventional editing applications can be time-consuming, especially when multiple people appear in the same image or video.
+
+Many editing workflows also lack a straightforward way to select individual faces and apply privacy-focused effects.
+
+## Proposed Solution
+
+FaceBlur provides a mobile-based solution that combines automatic face detection with flexible editing controls.
+
+Using Google ML Kit, the application identifies faces in images and video content. Users can select detected faces or manually mark areas for blurring, choose from multiple blur effects, and export the edited media.
 
 ## Key Features
 
-- **Image Import:** Select images from the device gallery.
-- **Video Import:** Import videos for face detection and editing.
-- **Automatic Face Detection:** Detect faces using Google ML Kit.
-- **Manual Face Selection:** Manually select or mark areas for blurring.
-- **Multiple Blur Effects:** Choose from Gaussian, Mosaic, Colour and Background Blur.
-- **Image Export:** Save edited images in JPEG and PNG formats.
-- **Video Processing:** Apply face-blurring effects to videos.
-- **Preview:** Review edited media before exporting.
-- **Recent Projects:** Search, filter, share and delete recent edits.
-- **Settings:** Manage application preferences.
-- **Premium Interface:** Includes a premium screen and billing integration interfaces.
+### Image Processing
 
+- Import images from the device gallery.
+- Automatic face detection using Google ML Kit.
+- Select individual detected faces for blurring.
+- Manually select additional areas when needed.
+- Apply Gaussian, Mosaic, Colour, and Background Blur effects.
+- Preview edited images before exporting.
+- Export images in JPEG and PNG formats.
 
+### Video Processing
 
-## Application Screenshots
+- Import videos from the device.
+- Analyze video content for face detection.
+- Apply face-blurring effects to video content.
+- Preview processed videos.
+- Export edited video files.
+- Preserve original audio during video processing.
 
-### 1. Home Screen
-The main screen of the Face Blur application.
+### Additional Features
 
-![Home Screen](FaceBlur-Screenshots/home.png)
+- Recent projects with search and filtering.
+- Preview previously processed media.
+- Share and delete recent projects.
+- Persistent application settings.
+- Premium interface and billing integration interfaces.
 
-### 2. Image Import
-Import an image from the device gallery.
+## How Does FaceBlur Solve the Problem?
 
-![Image Import](FaceBlur-Screenshots/image-import.png)
+FaceBlur makes face anonymization more convenient through the following functionality:
 
-### 3. Face Detection
-Automatic face detection using ML Kit.
-
-![Face Detection](FaceBlur-Screenshots/face-detection.png)
-
-### 4. Blur Editor
-Apply different blur effects to detected faces.
-
-![Blur Editor](FaceBlur-Screenshots/blur-editor.png)
-
-### 5. Video Analysis
-Analyze videos to detect faces.
-
-![Analyzing Video](FaceBlur-Screenshots/analyzing-video.png)
-
-### 6. Video Editing
-Apply face blur effects to videos.
-
-![Video Editing](FaceBlur-Screenshots/video-editing.png)
-
-### 7. Export Result
-Preview and save the edited media.
-
-![Export Result](FaceBlur-Screenshots/export-result.png)
-## Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Kotlin | Android application development |
-| XML | User interface development |
-| Android Studio | Development environment |
-| Google ML Kit | Face detection |
-| ViewBinding | UI component handling |
-| Navigation Component | Screen navigation |
-| Gradle | Build automation |
+1. **Automated Face Detection:** Identifies faces without requiring users to locate each face manually.
+2. **Selective Face Blurring:** Allows users to choose specific faces instead of blurring the entire image.
+3. **Manual Selection:** Provides additional control when automatic detection does not cover the required area.
+4. **Multiple Blur Effects:** Offers different visual effects for concealing identities.
+5. **Preview and Export:** Allows users to review edited media before saving the final result.
 
 ## Application Workflow
 
-1. Import an image or video from the device.
+### Image Processing Workflow
+
+1. Import an image from the device gallery.
 2. Detect faces automatically using ML Kit.
-3. Select detected faces or mark areas manually.
-4. Choose a suitable blur effect.
-5. Preview the edited media.
-6. Export and save the final result.
+3. Select the faces that need to be blurred.
+4. Use manual selection if additional areas require editing.
+5. Choose the desired blur effect.
+6. Preview and export the edited image.
 
-## Project Structure
+### Video Processing Workflow
 
-```text
-FaceBlur/
-├── app/
-│   └── src/
-│       └── main/
-│           ├── java/
-│           └── res/
-├── docs/
-│   └── figma-reference/
-├── gradle/
-├── screenshots/
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-```
+1. Import a video from the device.
+2. Analyze the video content.
+3. Detect faces in the video.
+4. Apply the required face-blurring effects.
+5. Preview the processed video.
+6. Export the final video.
 
-## Design Reference
+## Technology Stack
 
-The application's interface was designed in Figma. The project also includes exported design assets, screen documentation, design system references and navigation details.
+| Technology                   | Purpose                         |
+| ---------------------------- | ------------------------------- |
+| Kotlin                       | Android application development |
+| XML                          | User interface layouts          |
+| Android Studio               | Development environment         |
+| Google ML Kit Face Detection | Automatic face detection        |
+| View Binding                 | Accessing UI components         |
+| Android Navigation Component | Screen navigation               |
+| Android Media APIs           | Image and video processing      |
+| Gradle                       | Build and dependency management |
 
-## Getting Started
+## Application Screenshots
+
+The following screenshots demonstrate the application's interface, image and video processing workflows, and additional functionality.
+
+### 1. Home Screen
+
+The main screen provides access to the application's image and video processing features.
+
+\<p align="center">   \<img src="screenshots/home.png" alt="FaceBlur Home Screen" width="300"> \</p>
+
+### 2. Image Import
+
+Users can select an image from their device gallery to begin editing.
+
+\<p align="center">   \<img src="screenshots/image-import.png" alt="Image Import" width="300"> \</p>
+
+### 3. Detecting Faces in an Image
+
+The application analyzes the selected image and identifies faces automatically.
+
+\<p align="center">   \<img src="screenshots/image-detecting-faces.png" alt="Image Face Detection" width="300"> \</p>
+
+### 4. Select Faces
+
+Users can select individual detected faces for anonymization.
+
+\<p align="center">   \<img src="screenshots/image-select-faces.png" alt="Image Face Selection" width="300"> \</p>
+
+### 5. Manual Face Selection
+
+Manual selection provides additional control over the areas that need to be blurred.
+
+\<p align="center">   \<img src="screenshots/image-manual-selection.png" alt="Manual Face Selection" width="300"> \</p>
+
+### 6. Image Editor
+
+Users can choose and apply different blur effects to selected areas.
+
+\<p align="center">   \<img src="screenshots/image-editor.png" alt="Image Editor" width="300"> \</p>
+
+### 7. Image Export
+
+The export screen provides options for saving the edited image.
+
+\<p align="center">
+&#x20; \<img src="screenshots/image-export.png" alt="Image Export" width="300">
+\</p>
+
+### 8. Image Export Result
+
+Preview of the final processed image.
+
+\<p align="center">   \<img src="screenshots/image-export-result.png" alt="Image Export Result" width="300"> \</p>
+
+### 9. Video Import
+
+Users can select a video from their device for processing.
+
+\<p align="center">
+&#x20; \<img src="screenshots/video-import.png" alt="Video Import" width="300">
+\</p>
+
+### 10. Video Analysis
+
+The application analyzes the selected video before processing.
+
+\<p align="center">
+&#x20; \<img src="screenshots/analyzing-video.png" alt="Analyzing Video" width="300">
+\</p>
+
+### 11. Detecting Faces in a Video
+
+The application detects faces in the video content for further processing.
+
+\<p align="center">
+&#x20; \<img src="screenshots/video-detecting-faces.png" alt="Video Face Detection" width="300">
+\</p>
+
+### 12. Video Editor
+
+Users can configure face-blurring effects for video content.
+
+\<p align="center">   \<img src="screenshots/video-editor.png" alt="Video Editor" width="300"> \</p>
+
+### 13. Video Export
+
+The processed video can be exported from the application.
+
+\<p align="center">   \<img src="screenshots/video-export.png" alt="Video Export" width="300"> \</p>
+
+### 14. Video Export Result
+
+Preview of the final processed video.
+
+\<p align="center">   \<img src="screenshots/video-export-result.png" alt="Video Export Result" width="300"> \</p>
+
+### 15. Recent Projects
+
+Users can access, search, filter, preview, share, and delete previously processed media.
+
+\<p align="center">
+&#x20; \<img src="screenshots/recents.png" alt="Recent Projects" width="300">
+\</p>
+
+### 16. Settings
+
+The settings screen provides access to application preferences.
+
+\<p align="center">
+&#x20; \<img src="screenshots/settings.png" alt="Application Settings" width="300">
+\</p>
+
+### 17. Premium
+
+The premium screen presents the application's premium interface and billing integration.
+
+\<p align="center">
+&#x20; \<img src="screenshots/premium.png" alt="Premium Screen" width="300">
+\</p>
+
+## Project Architecture
+
+The application is organized into an Android application module with dedicated components for user interface, navigation, face detection, media processing, and application settings.
+
+- **UI Layer:** XML layouts and Android fragments.
+- **Navigation Layer:** Android Navigation Component for screen transitions.
+- **Detection Layer:** Google ML Kit integration for face detection.
+- **Media Processing Layer:** Image and video processing, editing, and export.
+- **State Management:** Navigation-scoped state and persistent application preferences.
+
+## Installation and Setup
 
 ### Prerequisites
+
 - Android Studio
 - Android SDK
 - JDK compatible with the project Gradle configuration
-- Android device or emulator (Android 7.0 / API 24 or above)
+- Android device or emulator
 
-### Installation
+### Steps
 
 1. Clone the repository:
 
@@ -113,21 +237,22 @@ The application's interface was designed in Figma. The project also includes exp
    git clone https://github.com/hiratabassum1039-cloud/FaceBlur.git
    ```
 
-2. Open the project in Android Studio.
-3. Allow Gradle synchronization to complete.
+2. Open the cloned project in Android Studio.
+
+3. Allow Gradle to sync and download the required dependencies.
+
 4. Connect an Android device or start an emulator.
-5. Run the application.
+
+5. Build and run the application.
+
+**Minimum Android Version:** Android 7.0 (API 24)
 
 ## Developer
 
 **Hira Tabassum**
 
-BSCS Student | Android App Developer
+BS Computer Science Student | Android Application Developer
 
-GitHub: [hiratabassum1039-cloud](https://github.com/hiratabassum1039-cloud)
+[GitHub Profile](https://github.com/hiratabassum1039-cloud)
 
-Project Repository: [FaceBlur](https://github.com/hiratabassum1039-cloud/FaceBlur)
-
----
-
-*Developed as an Android application development project.*
+[FaceBlur Repository](https://github.com/hiratabassum1039-cloud/FaceBlur)
