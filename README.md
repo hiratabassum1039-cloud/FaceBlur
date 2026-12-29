@@ -98,117 +98,137 @@ The following screenshots demonstrate the application's interface, image and vid
 
 The main screen provides access to the application's image and video processing features.
 
-\<p align="center">   \<img src="screenshots/home.png" alt="FaceBlur Home Screen" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/home.png" alt="FaceBlur Home Screen" width="300">
+</p>
 
 ### 2. Image Import
 
 Users can select an image from their device gallery to begin editing.
 
-\<p align="center">   \<img src="screenshots/image-import.png" alt="Image Import" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/image-import.png" alt="Image Import" width="300">
+</p>
 
 ### 3. Detecting Faces in an Image
 
 The application analyzes the selected image and identifies faces automatically.
 
-\<p align="center">   \<img src="screenshots/image-detecting-faces.png" alt="Image Face Detection" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/image-detecting-faces.png" alt="Image Face Detection" width="300">
+</p>
 
 ### 4. Select Faces
 
 Users can select individual detected faces for anonymization.
 
-\<p align="center">   \<img src="screenshots/image-select-faces.png" alt="Image Face Selection" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/image-select-faces.png" alt="Image Face Selection" width="300">
+</p>
 
 ### 5. Manual Face Selection
 
 Manual selection provides additional control over the areas that need to be blurred.
 
-\<p align="center">   \<img src="screenshots/image-manual-selection.png" alt="Manual Face Selection" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/image-manual-selection.png" alt="Manual Face Selection" width="300">
+</p>
 
 ### 6. Image Editor
 
 Users can choose and apply different blur effects to selected areas.
 
-\<p align="center">   \<img src="screenshots/image-editor.png" alt="Image Editor" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/image-editor.png" alt="Image Editor" width="300">
+</p>
 
 ### 7. Image Export
 
 The export screen provides options for saving the edited image.
 
-\<p align="center">
-&#x20; \<img src="screenshots/image-export.png" alt="Image Export" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/image-export.png" alt="Image Export" width="300">
+</p>
 
 ### 8. Image Export Result
 
 Preview of the final processed image.
 
-\<p align="center">   \<img src="screenshots/image-export-result.png" alt="Image Export Result" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/image-export-result.png" alt="Image Export Result" width="300">
+</p>
 
 ### 9. Video Import
 
 Users can select a video from their device for processing.
 
-\<p align="center">
-&#x20; \<img src="screenshots/video-import.png" alt="Video Import" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/video-import.png" alt="Video Import" width="300">
+</p>
 
 ### 10. Video Analysis
 
 The application analyzes the selected video before processing.
 
-\<p align="center">
-&#x20; \<img src="screenshots/analyzing-video.png" alt="Analyzing Video" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/analyzing-video.png" alt="Analyzing Video" width="300">
+</p>
 
 ### 11. Detecting Faces in a Video
 
 The application detects faces in the video content for further processing.
 
-\<p align="center">
-&#x20; \<img src="screenshots/video-detecting-faces.png" alt="Video Face Detection" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/video-detecting-faces.png" alt="Video Face Detection" width="300">
+</p>
 
 ### 12. Video Editor
 
 Users can configure face-blurring effects for video content.
 
-\<p align="center">   \<img src="screenshots/video-editor.png" alt="Video Editor" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/video-editor.png" alt="Video Editor" width="300">
+</p>
 
 ### 13. Video Export
 
 The processed video can be exported from the application.
 
-\<p align="center">   \<img src="screenshots/video-export.png" alt="Video Export" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/video-export.png" alt="Video Export" width="300">
+</p>
 
 ### 14. Video Export Result
 
 Preview of the final processed video.
 
-\<p align="center">   \<img src="screenshots/video-export-result.png" alt="Video Export Result" width="300"> \</p>
+<p align="center">
+  <img src="screenshots/video-export-result.png" alt="Video Export Result" width="300">
+</p>
 
 ### 15. Recent Projects
 
 Users can access, search, filter, preview, share, and delete previously processed media.
 
-\<p align="center">
-&#x20; \<img src="screenshots/recents.png" alt="Recent Projects" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/recents.png" alt="Recent Projects" width="300">
+</p>
 
 ### 16. Settings
 
 The settings screen provides access to application preferences.
 
-\<p align="center">
-&#x20; \<img src="screenshots/settings.png" alt="Application Settings" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/settings.png" alt="Application Settings" width="300">
+</p>
 
 ### 17. Premium
 
 The premium screen presents the application's premium interface and billing integration.
 
-\<p align="center">
-&#x20; \<img src="screenshots/premium.png" alt="Premium Screen" width="300">
-\</p>
+<p align="center">
+  <img src="screenshots/premium.png" alt="Premium Screen" width="300">
+</p>
 
 ## Project Architecture
 
